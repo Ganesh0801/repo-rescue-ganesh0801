@@ -1,9 +1,4 @@
-# project
 
-my project
-
-run it with python app.py
-@'
 # Campus Notice Board
 
 A small API that shows campus club notices in one place, for students.
@@ -43,6 +38,3 @@ npm test
 ## Architecture
 `src/server.js` serves `/health` and `/notices` from an in-memory list.
 Tests are in `tests/` and documents in `docs/`.
-'@ | Set-Content -Encoding ascii README.md
-git add README.md
-git commit -m "docs: add setup, run and test steps to README"
